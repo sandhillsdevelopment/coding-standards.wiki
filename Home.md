@@ -1,4 +1,4 @@
-# Sandhills Development Coding Standards
+# Sandhills Development Best Practices
 
 ***
 
